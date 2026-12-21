@@ -49,7 +49,7 @@ const whatsappUrl = useWhatsApp()
         <pre class="code-card"><code><span class="tk-k">const</span> dev = {
   name: <span class="tk-s">'{{ profile.name }}'</span>,
   stack: [<span class="tk-s">'Laravel'</span>, <span class="tk-s">'Vue 3'</span>,
-          <span class="tk-s">'TypeScript'</span>, <span class="tk-s">'Node.js'</span>],
+          <span class="tk-s">'JavaScript'</span>, <span class="tk-s">'Node.js'</span>],
   years: <span class="tk-n">11</span>,
   remote: <span class="tk-k">true</span>,
 }</code></pre>
