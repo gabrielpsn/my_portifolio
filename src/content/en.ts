@@ -22,6 +22,7 @@ export const en: Content = {
     download: 'Download',
     visit: 'Visit site',
     footer: 'Built with Vue 3 and Vite. Hosted on Cloudflare.',
+    whatsappMessage: 'Hi João Gabriel! I saw your portfolio and would like to talk.',
   },
   hero: {
     greeting: "Hi, I'm",
