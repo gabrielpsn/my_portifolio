@@ -26,6 +26,7 @@ export interface Content {
     download: string
     visit: string
     footer: string
+    whatsappMessage: string
   }
   hero: {
     greeting: string

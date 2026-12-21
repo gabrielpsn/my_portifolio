@@ -1,9 +1,11 @@
 <script setup lang="ts">
 import { useI18n } from '../composables/useI18n'
 import { profile } from '../content/profile'
+import { useWhatsApp } from '../composables/useWhatsApp'
 import AppIcon from './AppIcon.vue'
 
 const { t } = useI18n()
+const whatsappUrl = useWhatsApp()
 </script>
 
 <template>
@@ -32,6 +34,9 @@ const { t } = useI18n()
           </li>
           <li>
             <a class="icon-btn" :href="profile.linkedin" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><AppIcon name="linkedin" /></a>
+          </li>
+          <li>
+            <a class="icon-btn" :href="whatsappUrl" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><AppIcon name="whatsapp" /></a>
           </li>
           <li>
             <a class="icon-btn" :href="`mailto:${profile.email}`" aria-label="E-mail"><AppIcon name="mail" /></a>
