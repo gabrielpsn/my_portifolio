@@ -6,8 +6,8 @@ Feito com **Vue 3 + Vite + TypeScript**, bilíngue (português e inglês) e publ
 ## Recursos
 
 - Seções: início, sobre, experiência, projetos, habilidades e contato
-- Português e inglês (detecta o idioma do navegador e lembra a escolha)
-- Tema claro e escuro
+- Português por padrão, com opção de inglês (lembra a escolha)
+- Tema escuro por padrão, com opção de tema claro
 - Currículo em PDF para download no idioma selecionado
 - Layout responsivo e animações que respeitam "reduzir movimento"
 

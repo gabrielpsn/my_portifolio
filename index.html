@@ -15,9 +15,8 @@
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <script>
       ;(function () {
-        var t = localStorage.getItem('theme')
-        if (!t) t = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'
-        document.documentElement.dataset.theme = t
+        // Tema escuro por padrão; respeita a escolha salva pelo visitante.
+        document.documentElement.dataset.theme = localStorage.getItem('theme') === 'light' ? 'light' : 'dark'
       })()
     </script>
   </head>
