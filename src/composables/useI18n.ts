@@ -8,8 +8,8 @@ const dictionaries = { pt, en }
 
 function initialLocale(): Locale {
   const saved = localStorage.getItem(STORAGE_KEY)
-  if (saved === 'pt' || saved === 'en') return saved
-  return navigator.language.toLowerCase().startsWith('pt') ? 'pt' : 'en'
+  // Português por padrão; respeita a escolha salva pelo visitante.
+  return saved === 'en' ? 'en' : 'pt'
 }
 
 const locale = ref<Locale>(initialLocale())
