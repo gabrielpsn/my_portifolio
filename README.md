@@ -1,32 +1,46 @@
 # Portfólio — João Gabriel
 
-Site de portfólio profissional, estático (HTML, CSS e JavaScript puros), sem etapa de build.
+Portfólio profissional de João Gabriel Pereira da Silva Neto, Desenvolvedor Full Stack Sênior.
+Feito com **Vue 3 + Vite + TypeScript**, bilíngue (português e inglês) e publicado na **Cloudflare**.
 
 ## Recursos
 
-- Seções: início, sobre, habilidades, projetos, experiência/formação e contato
-- Tema claro e escuro (lembra a escolha do visitante)
-- Layout responsivo com menu para celular
-- Animações suaves que respeitam "reduzir movimento"
-- Todo o conteúdo em um único arquivo: [`content.js`](content.js)
+- Seções: início, sobre, experiência, projetos, habilidades e contato
+- Português e inglês (detecta o idioma do navegador e lembra a escolha)
+- Tema claro e escuro
+- Currículo em PDF para download no idioma selecionado
+- Layout responsivo e animações que respeitam "reduzir movimento"
 
-## Como editar
+## Desenvolvimento
 
-1. Abra `content.js` e troque os itens marcados com `TODO` pelos seus dados.
-2. Para usar uma foto, coloque-a em `assets/` (ex.: `assets/foto.jpg`) e preencha `photo`.
-3. Para o botão de currículo, coloque o PDF em `assets/` e preencha `resume`.
-
-## Rodar localmente
-
-Abra `index.html` no navegador, ou sirva a pasta:
+Requer Node.js 22.12 ou superior.
 
 ```bash
-python3 -m http.server 8000
-# acesse http://localhost:8000
+npm install
+npm run dev       # servidor local em http://localhost:5173
+npm run build     # checa tipos e gera dist/
+npm run preview   # serve a build localmente
 ```
 
-## Publicar no GitHub Pages
+## Como editar o conteúdo
 
-O workflow `.github/workflows/deploy.yml` publica o site a cada push na `main`.
-Uma única vez, em **Settings → Pages**, escolha **Source: GitHub Actions**.
-O site ficará em `https://gabrielpsn.github.io/my_portifolio/`.
+- Textos em português: `src/content/pt.ts`
+- Textos em inglês: `src/content/en.ts`
+- Nome, e-mail e links: `src/content/profile.ts`
+- Currículos: `public/cv/`
+
+## Deploy na Cloudflare
+
+O workflow `.github/workflows/deploy.yml` roda a build em todo push e pull request.
+Quando a build roda na `main`, o site é publicado na Cloudflare (Workers com assets estáticos,
+configurado em `wrangler.jsonc`).
+
+Configuração única, em **Settings → Secrets and variables → Actions** do repositório:
+
+| Secret | Onde conseguir |
+| --- | --- |
+| `CLOUDFLARE_API_TOKEN` | Cloudflare → My Profile → API Tokens → Create Token → modelo **Edit Cloudflare Workers** |
+| `CLOUDFLARE_ACCOUNT_ID` | Cloudflare → Workers & Pages → Account ID (coluna da direita) |
+
+Depois do primeiro deploy, o site fica em `https://joao-gabriel-portfolio.<seu-subdominio>.workers.dev`.
+Para usar um domínio próprio, adicione-o em Workers & Pages → joao-gabriel-portfolio → Settings → Domains & Routes.

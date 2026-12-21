@@ -1,0 +1,10 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Nome do projeto na Cloudflare. O site fica em https://<name>.<subdominio>.workers.dev
+  "name": "joao-gabriel-portfolio",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}
