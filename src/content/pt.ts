@@ -4,7 +4,7 @@ export const pt: Content = {
   meta: {
     title: 'João Gabriel | Desenvolvedor Full Stack Sênior',
     description:
-      'Desenvolvedor Full Stack Sênior com 11 anos de experiência em PHP/Laravel, Vue.js, TypeScript e Node.js.',
+      'Desenvolvedor Full Stack Sênior com 11 anos de experiência em PHP/Laravel, Vue.js, JavaScript e Node.js.',
     htmlLang: 'pt-BR',
   },
   nav: {
@@ -27,7 +27,7 @@ export const pt: Content = {
   hero: {
     greeting: 'Olá, eu sou',
     role: 'Desenvolvedor Full Stack Sênior',
-    stack: 'PHP/Laravel · Vue.js · TypeScript · Node.js',
+    stack: 'PHP/Laravel · Vue.js · JavaScript · Node.js',
     location: 'Paulista, PE, Brasil · Remoto',
     availability: 'Disponível para novos projetos',
     ctaProjects: 'Ver projetos',
@@ -132,7 +132,7 @@ export const pt: Content = {
     title: 'Habilidades',
     groups: [
       { name: 'Backend', items: ['PHP 8.x', 'Laravel (8–11)', 'Node.js', 'APIs REST', 'Laravel Queues', 'Redis'] },
-      { name: 'Frontend', items: ['TypeScript', 'JavaScript (ES6+)', 'Vue.js 2 e 3', 'Quasar', 'Pinia', 'Vite', 'Webpack', 'PWA'] },
+      { name: 'Frontend', items: ['JavaScript (ES6+)', 'Vue.js 2 e 3', 'Quasar', 'Pinia', 'Vite', 'Webpack', 'PWA'] },
       { name: 'Banco de dados', items: ['MySQL', 'MariaDB', 'SQL Server', 'Stored procedures', 'Otimização de consultas'] },
       { name: 'Testes', items: ['Pest', 'PHPUnit', 'Cypress', 'Vitest'] },
       { name: 'Infra', items: ['Docker', 'Docker Compose', 'Nginx', 'Linux', 'AWS S3', 'Git', 'CI/CD'] },
